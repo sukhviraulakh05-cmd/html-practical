@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+       <meta charset="UTF-8">
+       <meta name= "author" content = "Sukhvir"> 
+       <meta name="description" content="This page conatains all the things I am learning 
+       how to create as I learn Html">
+    <title>My First Practical</title>
+    <link rel="icon" href="html5.png" type="image/x-icon">
+    <link rel="stylesheet" href="main.css" type="text/css">
+
+    </head>
+
+    <body>
+        <header>
+       <h1>My Goals for the year</h1>
+
+       <hr> 
+
+       <nav aria-labelledby="primary-navigation">
+         <h2 id="primary-navigation"> primary-navigation</h2>
+             <ul>
+            <li> <a href= "#html"> Learn html </a> 
+                </li>
+                 
+        <li>  <a href="#places"> Places to go </a>
+                <a href="#Coffee "> Places to go </a>
+            </li>
+             </ul>
+       </nav>
+
+       
+    </header>
+    <hr>
+
+    <main>
+
+       <article id="html">
+       <p>This is my first webpage.</p>
+          <section>
+            <h2>HTML5</h2>
+       <figure>
+       <img src="img1.jpg" alt="HTML5Logo" title="I'm learning HTML5" width="300" length="300" loading="lazy">
+       <figcaption>
+        First Webpage Picture  
+        <p>
+        <code>&lt;h1&gt; Hello World!&lt;/h1&gt;</code>
+        </p>
+       </figcaption>
+       </figure>
+      </section>
+
+
+       <h2>I'm ready <em>to learn Html</em> </h2>
+       <p> I also like <em>to go out</em>. </p>
+        <ol>
+        <li><p>...Parks, natural beauty</p></li>
+        <li><p>...Malls, for shopping</p></li>
+        <li><p>...Walking,for health</p></li>
+        </ol>
+        <aside> 
+            <details>
+                <summary> Do you like <mark>Coffee</mark>?</summary>
+                <p> Yes, I guess. Everyday, I take coffee at <time datetime="08:00">8 am </time> </p>
+            </details>
+        </aside>
+    </article>
+    
+    <table>
+        <caption> My daily schedule</caption>
+        <th>
+        <tr>
+            <th> &nbsp; </th>
+            <th scope="col">Time</th>
+           <th scope="col">Activity</th>
+        </tr>
+        </th>
+        <tbody>
+           
+        <tr>
+            <th>Morning</th>
+            <td>
+                <time datetime="8:00">8am</time> - <time datetime="10:00">10am</time>
+            </td>
+            <td>Breakfast, shower, walking</td>
+        </tr>
+  
+
+    
+        <tr>
+            <th>Afternoon</th>
+            <td>
+                <time datetime="11:00">11am</time> - <time datetime="12:00">12am</time>
+            </td>
+            <td>Study</td>
+        </tr>
+    
+       <tr>
+        <th>Evening</th>
+            <td>
+                <time datetime="12:00">12am</time> - <time datetime="5:00">5am</time>
+            </td>
+            <td>Study for other courses</td>
+        </tr>
+        <tr> 
+            <th>Night</th>
+            <td rowspan="2"> All Other Times</td>
+            <td>Free time</td>
+        </tr>
+        <tr>
+            <th>Night</th>
+            <td>Sleep</td>
+        </tr>
+        </tbody>
+
+        <tfoot> 
+            <tr> 
+                <td colspan="3"> And thats what i do everyday.</td>
+            </tr>
+    </tfoot>
+
+
+    </table>
+        <article id="places">
+
+       <h3>I will discuss about my favprite places to eat.</h3>
+
+       <figure> 
+       <img src="img2.jpg" alt="Places I love" title="Place I visited" width="300" length="300" loading="lazy">
+       <figcaption> SEcond wepage picture </figcaption>
+       </figure>
+       <section>
+       <p>Let me tell you some of <strong>my favorite food items</strong>, first </p>
+        <ul>
+        <li>Pasta- I like Pasta, doesn't matter red or white sauce.</li>
+        
+        <li>Pizza- Punjabi style pizzas are okay for me, but i like mor ethe ilalian styles.</li>
+        <li>Coffee- Thats a good energy source, or may be not <abbr title="Coffee"> <a href="https://roadtripalberta.com/edmonton-cafes-and-coffee-shops/">c</a></abbr>.  </li>
+         </ul> 
+        </section>
+        
+        <address> Mokha Cafe
+                  EDmonton,AB   
+                  Canada
+        </address>  
+
+        <figure> 
+        <img src="img1.jpg" alt="Coffee picture" title="Coffee" width="300" height="300" loading="lazy"> 
+        <figcaption> 
+           Coffee picture
+        </figcaption>  
+    </figure>
+       
+        <!-- A cafe located in EDmonton, AB-->
+        <dl> 
+           <dt>Mokha Cafe</dt>
+           <dd>It is located in <strong>Ellersie, Edmonton</strong>.</dd>
+
+           <dt>Chai Wala</dt>
+           <dd>It is located on <em> 17th street of Edmonton</em>.</dd>
+
+           <dt>Kadak Chai</dt>
+           <dd>It is located in <strong>WattCommon Of Edmonton</strong>.</dd>
+        </dl>
+
+    </article>
+
+
+    <hr>  <article id="contact">
+        <h2>Contact Me</h2>
+        <p>I'd really like to hear from you!</p>
+    </article>
+
+    <form action="https://httpbin.org/get" method="get">
+        <fieldset>
+            <legend>Personal Info</legend>
+        <p><label for="firstname">Firstname :</label>
+        <input type="text" name="firstname"
+        id="firstname" placeholder="Jane" autocomplete="on"
+        required 
+        autofocus>
+        </p>
+        <p>
+        <label for="lastname">Lastname :</label>
+        <input type="text" name="lastname"
+        id="lastname" placeholder="Doe" autocomplete="on"
+        required >
+        </p>
+        <p>
+        <label for="password">Password:</label>
+        <input type="password" name="password"
+        id="password" placeholder="your secret" 
+        required >
+        </p>
+         <p>
+        <label for="phone">Phone:</label>
+        <input type="tel" name="phone"
+        id="phone" placeholder="5555555555" 
+        pattern="[0-9]{3}[0-9]{3}[0-9]{4}"
+        required >
+        </p>
+         <p>
+       <label for="decade">Decade:</label>
+        <input type="number" name="decade"
+        id="decade" min="2000" max="2026"
+        step="5" value="2005">
+        </p>
+
+        <p>
+       <label for="coffee">Favourite coffee:</label>
+       <select name="coffee" id="coffee" multiple size="5">
+        <optgroup label="Coffees">
+        <option value="regular coffee">Regular Coffee</option>
+        <option value="iced coffee">Iced Coffee</option>
+        </optgroup>
+        <optgroup label="Espresso Drinks">
+        <option value="latte">Latte</option>
+        <option value="Cappuccino">Cappuccino</option>
+        <option value="cortado">Cartado</option>
+        <option value="americano">Americano</option>
+        </optgroup>
+        <option value="other">Other</option>
+       </select>
+        
+        </p>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>What is your favourite food?</legend>
+            <p>
+                <input type="radio" name="food" id="tacos" value="Tacos">
+                <label for="tacos">Tacos</label>
+            </p>
+            <p>
+                <input type="radio" name="food" id="pizzas" value="Pizzas">
+                <label for="pizzas">Pizzas</label>
+            </p>
+            <p>
+                <input type="radio" name="food" id="Otherfood" value="Other">
+                <label for="Otherfood">Other</label>
+            </p>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Do you have any pet?</legend>
+            <p>
+                <input type="checkbox" name="pets" id="dog" 
+                value="Dog">
+                <label for="dog">Dog</label>
+            </p>
+            <p>
+                <input type="checkbox" name="pets" id="cat" 
+                value="cat">
+                <label for="cat">Cat</label>
+            </p>
+            <p>
+                <input type="checkbox" name="pets" id="fish" 
+                value="fish">
+                <label for="fish">Fish</label>
+            </p>
+            <p>
+                <input type="checkbox" name="pets" id="otherpets" 
+                value="Otherpets">
+                <label for="otherpets">Other</label>
+            </p>
+        </fieldset>
+        <fieldset>
+            <legend>Send me a message!</legend>
+            <label for="message">Message:</label>
+            <br>
+            <textarea name="message" id="message" cols="30" rows="10"
+            placeholder="Type your message here"></textarea>
+        </fieldset>
+        <br>
+        <button type="submit">Submit</button>
+         <button type="submit" formaction="https://httpbin.org/post" formmethod="post">Post</button>
+        <button type="reset"> Reset</button>
+         
+    </form>
+       </main>
+
+      <hr>
+        <footer>
+            <p>
+       &lt;&lt;&lt; &copy; <a href="about.html">Sukhvir Aulakh</a> &gt;&gt;&gt;
+       <p> <a href="#" > Back to Top </a> </p>
+          </p>
+       </footer>
+
+    </body>
+
+</html>
